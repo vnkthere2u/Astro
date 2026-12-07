@@ -41,5 +41,6 @@
 "morning:2026-12-03": true,
 "evening:2026-12-03": true,
 "morning:2026-12-04": true,
-"morning:2026-12-07": true
+"morning:2026-12-07": true,
+"evening:2026-12-04": true
 }
