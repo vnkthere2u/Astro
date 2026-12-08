@@ -1,33 +1,33 @@
 {
 "AUTO|intraday|book1": {
 "meaningful": false,
-"k": 7,
-"n": 10
+"k": 8,
+"n": 11
 },
 "AUTO|intraday|book2": {
 "meaningful": false,
-"k": 9,
-"n": 21
+"k": 10,
+"n": 22
 },
 "AUTO|intraday|view": {
 "meaningful": false,
-"k": 9,
-"n": 18
+"k": 10,
+"n": 19
 },
 "BANK|intraday|book1": {
 "meaningful": false,
 "k": 7,
-"n": 15
+"n": 16
 },
 "BANK|intraday|book2": {
 "meaningful": false,
 "k": 13,
-"n": 21
+"n": 22
 },
 "BANK|intraday|view": {
 "meaningful": false,
 "k": 9,
-"n": 14
+"n": 15
 },
 "BANK|short|book1": {
 "meaningful": false,
@@ -41,18 +41,18 @@
 },
 "CAPGOODS|intraday|book1": {
 "meaningful": false,
-"k": 10,
-"n": 18
+"k": 11,
+"n": 19
 },
 "CAPGOODS|intraday|book2": {
 "meaningful": false,
-"k": 9,
-"n": 21
+"k": 10,
+"n": 22
 },
 "CAPGOODS|intraday|view": {
 "meaningful": false,
-"k": 6,
-"n": 11
+"k": 7,
+"n": 12
 },
 "CRUDE|intraday|book1": {
 "meaningful": false,
@@ -81,18 +81,18 @@
 },
 "FMCG|intraday|book1": {
 "meaningful": false,
-"k": 10,
-"n": 18
+"k": 11,
+"n": 19
 },
 "FMCG|intraday|book2": {
 "meaningful": false,
-"k": 10,
-"n": 21
+"k": 11,
+"n": 22
 },
 "FMCG|intraday|view": {
 "meaningful": false,
-"k": 6,
-"n": 12
+"k": 7,
+"n": 13
 },
 "FMCG|short|book1": {
 "meaningful": false,
@@ -106,18 +106,18 @@
 },
 "GEMS|intraday|book1": {
 "meaningful": false,
-"k": 6,
-"n": 16
+"k": 7,
+"n": 17
 },
 "GEMS|intraday|book2": {
 "meaningful": false,
-"k": 13,
-"n": 21
+"k": 14,
+"n": 22
 },
 "GEMS|intraday|view": {
 "meaningful": false,
-"k": 7,
-"n": 12
+"k": 8,
+"n": 13
 },
 "GEMS|short|book1": {
 "meaningful": false,
@@ -137,27 +137,27 @@
 "GOLD|intraday|book2": {
 "meaningful": false,
 "k": 10,
-"n": 20
+"n": 21
 },
 "GOLD|intraday|view": {
 "meaningful": false,
 "k": 9,
-"n": 13
+"n": 14
 },
 "HEALTH|intraday|book1": {
 "meaningful": false,
 "k": 10,
-"n": 17
+"n": 18
 },
 "HEALTH|intraday|book2": {
 "meaningful": false,
 "k": 11,
-"n": 21
+"n": 22
 },
 "HEALTH|intraday|view": {
 "meaningful": false,
 "k": 8,
-"n": 12
+"n": 13
 },
 "HEALTH|short|book1": {
 "meaningful": false,
@@ -171,18 +171,18 @@
 },
 "HOSPITALITY|intraday|book1": {
 "meaningful": false,
-"k": 10,
-"n": 17
+"k": 11,
+"n": 18
 },
 "HOSPITALITY|intraday|book2": {
 "meaningful": false,
-"k": 10,
-"n": 21
+"k": 11,
+"n": 22
 },
 "HOSPITALITY|intraday|view": {
 "meaningful": false,
-"k": 7,
-"n": 14
+"k": 8,
+"n": 15
 },
 "HOSPITALITY|short|book1": {
 "meaningful": false,
@@ -197,12 +197,12 @@
 "INFRA|intraday|book1": {
 "meaningful": false,
 "k": 5,
-"n": 13
+"n": 14
 },
 "INFRA|intraday|book2": {
 "meaningful": false,
-"k": 9,
-"n": 21
+"k": 10,
+"n": 22
 },
 "INFRA|intraday|view": {
 "meaningful": false,
@@ -222,12 +222,12 @@
 "IT|intraday|book1": {
 "meaningful": false,
 "k": 5,
-"n": 10
+"n": 11
 },
 "IT|intraday|book2": {
 "meaningful": false,
-"k": 11,
-"n": 21
+"k": 12,
+"n": 22
 },
 "IT|intraday|view": {
 "meaningful": false,
@@ -252,22 +252,22 @@
 "MEDIA|intraday|book2": {
 "meaningful": false,
 "k": 8,
-"n": 21
+"n": 22
 },
 "MEDIA|intraday|view": {
 "meaningful": false,
 "k": 6,
-"n": 16
+"n": 17
 },
 "MEDIA|short|book1": {
 "meaningful": false,
 "k": 1,
-"n": 3
+"n": 4
 },
 "MEDIA|short|view": {
 "meaningful": false,
 "k": 1,
-"n": 3
+"n": 4
 },
 "METAL|intraday|book1": {
 "meaningful": false,
@@ -276,23 +276,23 @@
 },
 "METAL|intraday|book2": {
 "meaningful": false,
-"k": 11,
-"n": 21
+"k": 12,
+"n": 22
 },
 "METAL|intraday|view": {
 "meaningful": false,
-"k": 8,
-"n": 13
+"k": 9,
+"n": 14
 },
 "METAL|short|book1": {
 "meaningful": false,
-"k": 0,
-"n": 1
+"k": 1,
+"n": 2
 },
 "METAL|short|view": {
 "meaningful": false,
-"k": 0,
-"n": 1
+"k": 1,
+"n": 2
 },
 "NATGAS|intraday|book1": {
 "meaningful": false,
@@ -321,13 +321,13 @@
 },
 "NIFTY|intraday|book2": {
 "meaningful": false,
-"k": 14,
-"n": 21
+"k": 15,
+"n": 22
 },
 "NIFTY|intraday|view": {
 "meaningful": false,
-"k": 14,
-"n": 21
+"k": 15,
+"n": 22
 },
 "OILGAS|intraday|book1": {
 "meaningful": false,
@@ -336,13 +336,13 @@
 },
 "OILGAS|intraday|book2": {
 "meaningful": false,
-"k": 7,
-"n": 21
+"k": 8,
+"n": 22
 },
 "OILGAS|intraday|view": {
 "meaningful": false,
-"k": 4,
-"n": 12
+"k": 5,
+"n": 13
 },
 "OILGAS|short|book1": {
 "meaningful": false,
@@ -362,27 +362,27 @@
 "PHARMA|intraday|book2": {
 "meaningful": false,
 "k": 11,
-"n": 21
+"n": 22
 },
 "PHARMA|intraday|view": {
 "meaningful": false,
 "k": 7,
-"n": 13
+"n": 14
 },
 "POWER|intraday|book1": {
 "meaningful": false,
-"k": 7,
-"n": 16
+"k": 8,
+"n": 17
 },
 "POWER|intraday|book2": {
 "meaningful": false,
-"k": 7,
-"n": 21
+"k": 8,
+"n": 22
 },
 "POWER|intraday|view": {
 "meaningful": false,
-"k": 2,
-"n": 10
+"k": 3,
+"n": 11
 },
 "POWER|short|book1": {
 "meaningful": false,
@@ -397,17 +397,17 @@
 "PSU|intraday|book1": {
 "meaningful": false,
 "k": 7,
-"n": 10
+"n": 11
 },
 "PSU|intraday|book2": {
 "meaningful": false,
 "k": 12,
-"n": 21
+"n": 22
 },
 "PSU|intraday|view": {
 "meaningful": false,
 "k": 10,
-"n": 15
+"n": 16
 },
 "PUBLICATION|intraday|book1": {
 "meaningful": false,
@@ -417,12 +417,12 @@
 "PUBLICATION|intraday|book2": {
 "meaningful": false,
 "k": 8,
-"n": 21
+"n": 22
 },
 "PUBLICATION|intraday|view": {
 "meaningful": false,
 "k": 5,
-"n": 16
+"n": 17
 },
 "PUBLICATION|short|book1": {
 "meaningful": false,
@@ -437,12 +437,12 @@
 "REALTY|intraday|book1": {
 "meaningful": false,
 "k": 10,
-"n": 15
+"n": 16
 },
 "REALTY|intraday|book2": {
 "meaningful": false,
-"k": 12,
-"n": 21
+"k": 13,
+"n": 22
 },
 "REALTY|intraday|view": {
 "meaningful": false,
@@ -467,12 +467,12 @@
 "SILVER|intraday|book2": {
 "meaningful": false,
 "k": 9,
-"n": 21
+"n": 22
 },
 "SILVER|intraday|view": {
 "meaningful": false,
 "k": 8,
-"n": 17
+"n": 18
 },
 "STEEL|intraday|book1": {
 "meaningful": false,
@@ -481,13 +481,13 @@
 },
 "STEEL|intraday|book2": {
 "meaningful": false,
-"k": 11,
-"n": 21
+"k": 12,
+"n": 22
 },
 "STEEL|intraday|view": {
 "meaningful": false,
-"k": 8,
-"n": 15
+"k": 9,
+"n": 16
 },
 "TRAVEL|intraday|book1": {
 "meaningful": false,
@@ -496,13 +496,13 @@
 },
 "TRAVEL|intraday|book2": {
 "meaningful": false,
-"k": 10,
-"n": 21
+"k": 11,
+"n": 22
 },
 "TRAVEL|intraday|view": {
 "meaningful": false,
-"k": 9,
-"n": 16
+"k": 10,
+"n": 17
 },
 "GOLD|short|book1": {
 "meaningful": false,
@@ -527,22 +527,22 @@
 "CAPGOODS|short|book1": {
 "meaningful": false,
 "k": 0,
-"n": 2
+"n": 3
 },
 "CAPGOODS|short|view": {
 "meaningful": false,
 "k": 0,
-"n": 2
+"n": 3
 },
 "PSU|short|book1": {
 "meaningful": false,
 "k": 1,
-"n": 2
+"n": 3
 },
 "PSU|short|view": {
 "meaningful": false,
 "k": 1,
-"n": 2
+"n": 3
 },
 "SILVER|short|book1": {
 "meaningful": false,
@@ -556,13 +556,13 @@
 },
 "STEEL|short|book1": {
 "meaningful": false,
-"k": 1,
-"n": 2
+"k": 2,
+"n": 3
 },
 "STEEL|short|view": {
 "meaningful": false,
-"k": 1,
-"n": 2
+"k": 2,
+"n": 3
 },
 "AUTO|short|book1": {
 "meaningful": false,
