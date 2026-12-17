@@ -57,17 +57,17 @@
 "CRUDE|intraday|book1": {
 "meaningful": false,
 "k": 9,
-"n": 17
+"n": 20
 },
 "CRUDE|intraday|book2": {
 "meaningful": false,
-"k": 12,
-"n": 21
+"k": 15,
+"n": 24
 },
 "CRUDE|intraday|view": {
 "meaningful": false,
-"k": 6,
-"n": 11
+"k": 7,
+"n": 13
 },
 "CRUDE|short|book1": {
 "meaningful": false,
@@ -297,17 +297,17 @@
 "NATGAS|intraday|book1": {
 "meaningful": false,
 "k": 7,
-"n": 11
+"n": 14
 },
 "NATGAS|intraday|book2": {
 "meaningful": false,
-"k": 5,
-"n": 19
+"k": 7,
+"n": 23
 },
 "NATGAS|intraday|view": {
 "meaningful": false,
-"k": 3,
-"n": 12
+"k": 4,
+"n": 15
 },
 "NATGAS|short|book1": {
 "meaningful": false,
