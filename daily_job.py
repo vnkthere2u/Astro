@@ -26,6 +26,32 @@ OUTLOOK = HERE / 'data' / 'outlook.csv'
 OPEN_IST = (9, 15)
 ARW = {'Up': '🟢▲', 'Down': '🔴▼', 'Neutral': '🟡◆', 'No rule': '⚪'}
 _ENG = None
+REVIEW_DATE = date(2027, 2, 23)      # two-month review agreed on 23-Dec-2026
+
+
+def alerts_on() -> bool:
+    """Daily alerts run until the review date; after it they continue only if the trend watch has found a meaningful trend."""
+    if now_ist().date() < REVIEW_DATE: return True
+    st = TR.TDIR / 'trends.json'
+    return st.exists() and any(v.get('meaningful') for v in json.loads(st.read_text()).values())
+
+
+def review():
+    """One-time message on the review date: the on-time record since 23-Dec-2026 and the decision."""
+    if now_ist().date() < REVIEW_DATE or not A.once('review:2027-02'): return
+    df = TR.load()
+    s = df[(df['mode'] == 'live') & (df.status == 'scored') & df.actual_ret.notna() & (df.actual_ret != 0) & (df.date >= '2026-12-23')]
+    L = [f"🧾 <b>AstroMarket — 2-month review ({REVIEW_DATE:%d %b %Y})</b>", f"On-time calls scored since 23 Dec: {len(s)}"]
+    for col, nm in (('book1', 'Book 1'), ('book2', 'Book 2'), ('view', 'Combined')):
+        for hz, hn in (('intraday', 'today'), ('short', 'short term')):
+            y = s[(s.horizon == hz) & s[col].isin(['Up', 'Down'])]
+            if len(y): L.append(f"{nm} {hn}: {((y[col] == 'Up') == (y.actual_ret > 0)).mean():.0%} of {len(y)}")
+    if alerts_on():
+        L.append('🎯 A meaningful trend was found, so daily alerts continue.')
+    else:
+        L.append('No meaningful trend found. Daily alerts stop from today as agreed; the app and its rules stay available, '
+                 'and the trend watch keeps tracking quietly and will still message you if a trend appears.')
+    A.send('\n'.join(L))
 
 
 def engine():
@@ -100,7 +126,8 @@ def morning():
     d = now_ist().date()
     if d.weekday() >= 5: print('weekend'); return
     log(d)
-    if A.once(f'morning:{d}'):
+    review()
+    if alerts_on() and A.once(f'morning:{d}'):
         if not A.send(morning_text(d)): A.unmark(f'morning:{d}')
 
 
@@ -114,11 +141,12 @@ def evening():
     (TR.TDIR / 'summary.json').write_text(json.dumps(dict(updated=now_ist().isoformat(timespec='minutes'), scored_now=n, live=s,
                                                           paper_baseline=p), indent=1, default=float))
     print(f'scored {n}')
+    review()
     today = now_ist().date()
     for d in sorted({today - timedelta(days=i) for i in range(0, 4)}):     # catch up a missed evening
         if d.weekday() >= 5: continue
         t = evening_text(d)
-        if t and A.once(f'evening:{d}'):
+        if t and alerts_on() and A.once(f'evening:{d}'):
             if not A.send(t): A.unmark(f'evening:{d}')
     try:
         import trends
