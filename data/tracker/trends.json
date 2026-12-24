@@ -56,18 +56,18 @@
 },
 "CRUDE|intraday|book1": {
 "meaningful": false,
-"k": 9,
-"n": 20
+"k": 11,
+"n": 23
 },
 "CRUDE|intraday|book2": {
 "meaningful": false,
-"k": 15,
-"n": 24
+"k": 18,
+"n": 28
 },
 "CRUDE|intraday|view": {
 "meaningful": false,
-"k": 7,
-"n": 13
+"k": 9,
+"n": 16
 },
 "CRUDE|short|book1": {
 "meaningful": false,
